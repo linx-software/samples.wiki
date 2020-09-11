@@ -1,4 +1,4 @@
-## Purpose of these samples
+## Purpose
 1. Add value to the Linx community.
 1. Show what can be done with Linx.
 ## Requirements
@@ -11,6 +11,6 @@
 1. Can the developer open the solution and easily add or make changes to it?
 ## Process
 1. Agree that sample idea fits the purpose.
-1. Add a private repo to https://github.com/linx-software/samples and build the sample.
+1. Add a private repo to https://github.com/linx-softwareand build the sample.
 1. Review the sample when ready to go public.
 1. Make the repo public and add a link in the sample repo.
